@@ -5,7 +5,7 @@
   "starting_cash": 100.0,
   "cash": 64.48,
   "created_utc": "2026-10-19T04:31:10Z",
-  "updated_utc": "2026-12-05T07:50:27Z",
+  "updated_utc": "2026-12-05T16:54:32Z",
   "realized_pnl": -35.52,
   "positions": [],
   "trades": [
@@ -935,16 +935,20 @@
     {
       "t": "2026-12-05T07:50:27Z",
       "equity": 64.48
+    },
+    {
+      "t": "2026-12-05T16:54:32Z",
+      "equity": 64.48
     }
   ],
   "counters": {
     "next_trade": 7,
-    "next_order": 27
+    "next_order": 28
   },
   "policy": "simulated fills at quoted prices; no broker, wallet or order client",
   "orders": [
     {
-      "order_id": "W1796457027419-026",
+      "order_id": "W1796489672024-027",
       "market_id": "679022",
       "question": "Will David Lisnard win the 2027 French presidential election?",
       "url": "https://polymarket.com/market/will-david-lisnard-win-the-2027-french-presidential-election",
@@ -954,20 +958,20 @@
       "entry_type": "pullback",
       "trigger": "limit",
       "entry": 0.311,
-      "quote_at_approval": 0.313,
+      "quote_at_approval": 0.314,
       "stop": 0.306,
       "target": 0.361,
       "shares": 80,
       "risk_dollars": 0.4,
-      "time_limit_utc": "2026-12-05T13:50:27Z",
-      "created_utc": "2026-12-05T07:50:27Z",
-      "last_mark_utc": "2026-12-05T07:50:27Z",
+      "time_limit_utc": "2026-12-05T22:54:32Z",
+      "created_utc": "2026-12-05T16:54:32Z",
+      "last_mark_utc": "2026-12-05T16:54:32Z",
       "status": "WORKING"
     }
   ],
   "queued_this_run": [
     {
-      "order_id": "W1796457027419-026",
+      "order_id": "W1796489672024-027",
       "market_id": "679022",
       "question": "Will David Lisnard win the 2027 French presidential election?",
       "url": "https://polymarket.com/market/will-david-lisnard-win-the-2027-french-presidential-election",
@@ -977,14 +981,14 @@
       "entry_type": "pullback",
       "trigger": "limit",
       "entry": 0.311,
-      "quote_at_approval": 0.313,
+      "quote_at_approval": 0.314,
       "stop": 0.306,
       "target": 0.361,
       "shares": 80,
       "risk_dollars": 0.4,
-      "time_limit_utc": "2026-12-05T13:50:27Z",
-      "created_utc": "2026-12-05T07:50:27Z",
-      "last_mark_utc": "2026-12-05T07:50:27Z",
+      "time_limit_utc": "2026-12-05T22:54:32Z",
+      "created_utc": "2026-12-05T16:54:32Z",
+      "last_mark_utc": "2026-12-05T16:54:32Z",
       "status": "WORKING"
     }
   ]
