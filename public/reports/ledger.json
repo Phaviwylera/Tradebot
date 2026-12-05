@@ -10,7 +10,7 @@
     "total_pnl": -35.52,
     "return_pct": -35.52,
     "open_count": 0,
-    "working_count": 1,
+    "working_count": 0,
     "closed_count": 6,
     "win_count": 0,
     "loss_count": 6,
@@ -21,26 +21,7 @@
     "worst_trade": -15.18,
     "max_drawdown_pct": -35.52,
     "open_positions": [],
-    "working_orders": [
-      {
-        "order_id": "W1796489672024-027",
-        "market_id": "679022",
-        "question": "Will David Lisnard win the 2027 French presidential election?",
-        "url": "https://polymarket.com/market/will-david-lisnard-win-the-2027-french-presidential-election",
-        "side": "Yes",
-        "entry_type": "pullback",
-        "trigger": "limit",
-        "entry": 0.311,
-        "quote_at_approval": 0.314,
-        "last_price": 0.314,
-        "stop": 0.306,
-        "target": 0.361,
-        "shares": 80,
-        "risk_dollars": 0.4,
-        "time_limit_utc": "2026-12-05T22:54:32Z",
-        "created_utc": "2026-12-05T16:54:32Z"
-      }
-    ],
+    "working_orders": [],
     "closed_trades": [
       {
         "trade_id": "P1794514684516-006",
@@ -134,10 +115,6 @@
       }
     ],
     "equity_curve": [
-      {
-        "t": "2026-10-30T20:01:05Z",
-        "equity": 97.63
-      },
       {
         "t": "2026-10-30T23:49:20Z",
         "equity": 97.63
@@ -613,38 +590,20 @@
       {
         "t": "2026-12-05T16:54:32Z",
         "equity": 64.48
+      },
+      {
+        "t": "2026-12-05T22:57:53Z",
+        "equity": 64.48
       }
     ],
-    "updated_utc": "2026-12-05T16:54:32Z",
+    "updated_utc": "2026-12-05T22:57:53Z",
     "policy": "simulated fills at quoted prices; no broker, wallet or order client"
   },
   "starting_cash": 100.0,
   "cash": 64.48,
   "realized_pnl": -35.52,
   "open_positions": [],
-  "working_orders": [
-    {
-      "order_id": "W1796489672024-027",
-      "market_id": "679022",
-      "question": "Will David Lisnard win the 2027 French presidential election?",
-      "url": "https://polymarket.com/market/will-david-lisnard-win-the-2027-french-presidential-election",
-      "side": "Yes",
-      "category": "politics",
-      "event_id": "79987",
-      "entry_type": "pullback",
-      "trigger": "limit",
-      "entry": 0.311,
-      "quote_at_approval": 0.314,
-      "stop": 0.306,
-      "target": 0.361,
-      "shares": 80,
-      "risk_dollars": 0.4,
-      "time_limit_utc": "2026-12-05T22:54:32Z",
-      "created_utc": "2026-12-05T16:54:32Z",
-      "last_mark_utc": "2026-12-05T16:54:32Z",
-      "status": "WORKING"
-    }
-  ],
+  "working_orders": [],
   "closed_trades": [
     {
       "trade_id": "P1792385133524-001",
@@ -1576,7 +1535,11 @@
     {
       "t": "2026-12-05T16:54:32Z",
       "equity": 64.48
+    },
+    {
+      "t": "2026-12-05T22:57:53Z",
+      "equity": 64.48
     }
   ],
-  "updated_utc": "2026-12-05T16:54:32Z"
+  "updated_utc": "2026-12-05T22:57:53Z"
 }
