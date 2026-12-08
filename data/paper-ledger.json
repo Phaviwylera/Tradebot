@@ -5,7 +5,7 @@
   "starting_cash": 100.0,
   "cash": 64.48,
   "created_utc": "2026-10-19T04:31:10Z",
-  "updated_utc": "2026-12-08T02:50:40Z",
+  "updated_utc": "2026-12-08T14:02:28Z",
   "realized_pnl": -35.52,
   "positions": [],
   "trades": [
@@ -967,6 +967,10 @@
     {
       "t": "2026-12-08T02:50:40Z",
       "equity": 64.48
+    },
+    {
+      "t": "2026-12-08T14:02:28Z",
+      "equity": 64.48
     }
   ],
   "counters": {
@@ -974,50 +978,6 @@
     "next_order": 29
   },
   "policy": "simulated fills at quoted prices; no broker, wallet or order client",
-  "orders": [
-    {
-      "order_id": "W1796698240177-028",
-      "market_id": "561974",
-      "question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
-      "url": "https://polymarket.com/market/will-jd-vance-win-the-2028-republican-presidential-nomination",
-      "side": "Yes",
-      "category": "politics",
-      "event_id": "31875",
-      "entry_type": "pullback",
-      "trigger": "limit",
-      "entry": 0.324,
-      "quote_at_approval": 0.331,
-      "stop": 0.319,
-      "target": 0.374,
-      "shares": 77,
-      "risk_dollars": 0.39,
-      "time_limit_utc": "2026-12-08T08:50:40Z",
-      "created_utc": "2026-12-08T02:50:40Z",
-      "last_mark_utc": "2026-12-08T02:50:40Z",
-      "status": "WORKING"
-    }
-  ],
-  "queued_this_run": [
-    {
-      "order_id": "W1796698240177-028",
-      "market_id": "561974",
-      "question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
-      "url": "https://polymarket.com/market/will-jd-vance-win-the-2028-republican-presidential-nomination",
-      "side": "Yes",
-      "category": "politics",
-      "event_id": "31875",
-      "entry_type": "pullback",
-      "trigger": "limit",
-      "entry": 0.324,
-      "quote_at_approval": 0.331,
-      "stop": 0.319,
-      "target": 0.374,
-      "shares": 77,
-      "risk_dollars": 0.39,
-      "time_limit_utc": "2026-12-08T08:50:40Z",
-      "created_utc": "2026-12-08T02:50:40Z",
-      "last_mark_utc": "2026-12-08T02:50:40Z",
-      "status": "WORKING"
-    }
-  ]
+  "orders": [],
+  "queued_this_run": []
 }
