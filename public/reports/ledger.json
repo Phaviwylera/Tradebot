@@ -10,7 +10,7 @@
     "total_pnl": -35.52,
     "return_pct": -35.52,
     "open_count": 0,
-    "working_count": 0,
+    "working_count": 1,
     "closed_count": 6,
     "win_count": 0,
     "loss_count": 6,
@@ -21,7 +21,26 @@
     "worst_trade": -15.18,
     "max_drawdown_pct": -35.52,
     "open_positions": [],
-    "working_orders": [],
+    "working_orders": [
+      {
+        "order_id": "W1796698240177-028",
+        "market_id": "561974",
+        "question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
+        "url": "https://polymarket.com/market/will-jd-vance-win-the-2028-republican-presidential-nomination",
+        "side": "Yes",
+        "entry_type": "pullback",
+        "trigger": "limit",
+        "entry": 0.324,
+        "quote_at_approval": 0.331,
+        "last_price": 0.331,
+        "stop": 0.319,
+        "target": 0.374,
+        "shares": 77,
+        "risk_dollars": 0.39,
+        "time_limit_utc": "2026-12-08T08:50:40Z",
+        "created_utc": "2026-12-08T02:50:40Z"
+      }
+    ],
     "closed_trades": [
       {
         "trade_id": "P1794514684516-006",
@@ -115,10 +134,6 @@
       }
     ],
     "equity_curve": [
-      {
-        "t": "2026-10-31T23:12:07Z",
-        "equity": 94.08
-      },
       {
         "t": "2026-11-01T02:17:03Z",
         "equity": 94.08
@@ -594,16 +609,42 @@
       {
         "t": "2026-12-07T12:53:26Z",
         "equity": 64.48
+      },
+      {
+        "t": "2026-12-08T02:50:40Z",
+        "equity": 64.48
       }
     ],
-    "updated_utc": "2026-12-07T12:53:26Z",
+    "updated_utc": "2026-12-08T02:50:40Z",
     "policy": "simulated fills at quoted prices; no broker, wallet or order client"
   },
   "starting_cash": 100.0,
   "cash": 64.48,
   "realized_pnl": -35.52,
   "open_positions": [],
-  "working_orders": [],
+  "working_orders": [
+    {
+      "order_id": "W1796698240177-028",
+      "market_id": "561974",
+      "question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
+      "url": "https://polymarket.com/market/will-jd-vance-win-the-2028-republican-presidential-nomination",
+      "side": "Yes",
+      "category": "politics",
+      "event_id": "31875",
+      "entry_type": "pullback",
+      "trigger": "limit",
+      "entry": 0.324,
+      "quote_at_approval": 0.331,
+      "stop": 0.319,
+      "target": 0.374,
+      "shares": 77,
+      "risk_dollars": 0.39,
+      "time_limit_utc": "2026-12-08T08:50:40Z",
+      "created_utc": "2026-12-08T02:50:40Z",
+      "last_mark_utc": "2026-12-08T02:50:40Z",
+      "status": "WORKING"
+    }
+  ],
   "closed_trades": [
     {
       "trade_id": "P1792385133524-001",
@@ -1559,7 +1600,11 @@
     {
       "t": "2026-12-07T12:53:26Z",
       "equity": 64.48
+    },
+    {
+      "t": "2026-12-08T02:50:40Z",
+      "equity": 64.48
     }
   ],
-  "updated_utc": "2026-12-07T12:53:26Z"
+  "updated_utc": "2026-12-08T02:50:40Z"
 }
