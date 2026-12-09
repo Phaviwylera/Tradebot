@@ -5,7 +5,7 @@
   "starting_cash": 100.0,
   "cash": 64.48,
   "created_utc": "2026-10-19T04:31:10Z",
-  "updated_utc": "2026-12-08T14:02:28Z",
+  "updated_utc": "2026-12-09T00:43:47Z",
   "realized_pnl": -35.52,
   "positions": [],
   "trades": [
@@ -971,13 +971,61 @@
     {
       "t": "2026-12-08T14:02:28Z",
       "equity": 64.48
+    },
+    {
+      "t": "2026-12-09T00:43:47Z",
+      "equity": 64.48
     }
   ],
   "counters": {
     "next_trade": 7,
-    "next_order": 29
+    "next_order": 30
   },
   "policy": "simulated fills at quoted prices; no broker, wallet or order client",
-  "orders": [],
-  "queued_this_run": []
+  "orders": [
+    {
+      "order_id": "W1796777027000-029",
+      "market_id": "559652",
+      "question": "Will Gavin Newsom win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/market/will-gavin-newsom-win-the-2028-democratic-presidential-nomination-568",
+      "side": "Yes",
+      "category": "politics",
+      "event_id": "30829",
+      "entry_type": "pullback",
+      "trigger": "limit",
+      "entry": 0.115,
+      "quote_at_approval": 0.119,
+      "stop": 0.11,
+      "target": 0.165,
+      "shares": 120,
+      "risk_dollars": 0.6,
+      "time_limit_utc": "2026-12-09T06:43:46Z",
+      "created_utc": "2026-12-09T00:43:47Z",
+      "last_mark_utc": "2026-12-09T00:43:47Z",
+      "status": "WORKING"
+    }
+  ],
+  "queued_this_run": [
+    {
+      "order_id": "W1796777027000-029",
+      "market_id": "559652",
+      "question": "Will Gavin Newsom win the 2028 Democratic presidential nomination?",
+      "url": "https://polymarket.com/market/will-gavin-newsom-win-the-2028-democratic-presidential-nomination-568",
+      "side": "Yes",
+      "category": "politics",
+      "event_id": "30829",
+      "entry_type": "pullback",
+      "trigger": "limit",
+      "entry": 0.115,
+      "quote_at_approval": 0.119,
+      "stop": 0.11,
+      "target": 0.165,
+      "shares": 120,
+      "risk_dollars": 0.6,
+      "time_limit_utc": "2026-12-09T06:43:46Z",
+      "created_utc": "2026-12-09T00:43:47Z",
+      "last_mark_utc": "2026-12-09T00:43:47Z",
+      "status": "WORKING"
+    }
+  ]
 }
