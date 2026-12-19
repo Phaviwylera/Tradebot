@@ -1,0 +1,2789 @@
+{
+  "run_id": "20261219T154613Z-live",
+  "desk_version": "1.0.0",
+  "mode": "paper",
+  "source": "live",
+  "source_label": "LIVE PUBLIC DATA",
+  "source_detail": "Gamma /markets ordered by 24h volume, 10 page(s)",
+  "started_utc": "2026-12-19T15:46:13Z",
+  "finished_utc": "2026-12-19T15:54:03Z",
+  "duration_ms": 469648,
+  "universe": {
+    "size": 798,
+    "fetched_at": "2026-12-19T15:46:13Z",
+    "synthetic": false
+  },
+  "config": {
+    "mode": "paper",
+    "allow_live_orders": false,
+    "source": "live",
+    "fixture_file": "data/fixtures.json",
+    "gamma_base": "https://gamma-api.polymarket.com",
+    "clob_base": "https://clob.polymarket.com",
+    "news_base": "https://news.google.com/rss/search",
+    "universe_limit": 800,
+    "page_size": 100,
+    "request_timeout_s": 15,
+    "retries": 1,
+    "test_seed": 20261019,
+    "shortlist_size": 30,
+    "min_universe_size": 20,
+    "min_liquidity": 2000.0,
+    "max_spread": 0.05,
+    "min_minutes_to_resolution": 10,
+    "activity_floor": 8,
+    "require_news": true,
+    "max_items": 8,
+    "max_headline_age_hours": 24.0,
+    "news_freshness_minutes": 360,
+    "interval": "1d",
+    "fidelity_minutes": 15,
+    "min_history_points": 12,
+    "chart_freshness_minutes": 60,
+    "min_net_rr": 1.5,
+    "max_stop_distance": 0.12,
+    "max_entry_distance": 0.12,
+    "max_pullback_distance": 0.05,
+    "time_limit_hours": 6,
+    "bankroll": 100.0,
+    "max_positions": 5,
+    "max_total_exposure_pct": 25.0,
+    "max_position_risk_pct": 2.0,
+    "max_daily_risk_pct": 6.0,
+    "max_per_category": 2,
+    "max_per_event": 1,
+    "cost_buffer_pct": 2.0,
+    "min_reward_to_spread": 3.0,
+    "watchlist_freshness_minutes": 30,
+    "event_risk_high": "block",
+    "event_risk_medium": "halve",
+    "paper_enabled": true,
+    "starting_cash": 100.0,
+    "ledger_file": "data/paper-ledger.json",
+    "history_limit": 30,
+    "report_dir": "reports",
+    "stage_timeout_s": 120,
+    "stop_on_needs_data": true,
+    "refresh_seconds": 15,
+    "reports_endpoint": "/api/reports",
+    "public_copy": true,
+    "contracts_dir": "agents"
+  },
+  "contracts": {
+    "scout": "43f6930b4876cb76",
+    "news": "c9eae4a2dcaeb73a",
+    "charts": "ccdd520f2cc2c0e2",
+    "strategy": "2b31eed071259460",
+    "risk": "15b7375c95429162",
+    "boss": "a2aae20571b9e9fe"
+  },
+  "stage_ms": {
+    "scout": 94,
+    "news": 468552,
+    "boss": 0
+  },
+  "reports": {
+    "scout": {
+      "agent": "scout",
+      "label": "SCOUT",
+      "timestamp_utc": "2026-12-19T15:46:14Z",
+      "status": "complete",
+      "summary": "Scanned 798 markets, 170 passed quality filters, 30 on the watchlist.",
+      "evidence": [
+        {
+          "market_id": "7903007",
+          "question": "Guanzate: Stefano Travaglia vs Svyatoslav Gulin",
+          "url": "https://polymarket.com/market/atp-travagl-gulin-2026-12-19",
+          "category": "sports",
+          "event_id": "1582383",
+          "event_title": "Guanzate: Stefano Travaglia vs Svyatoslav Gulin",
+          "order_min_size": 5.0,
+          "score": 72,
+          "reasons": [
+            "1h move 78.5% is 4.0\u03c3 vs its category",
+            "24h move 65.5% is 4.0\u03c3 vs its category",
+            "24h volume $203,034.99 is 15.5\u00d7 the category median",
+            "1h and 24h moves point the same way"
+          ],
+          "metrics": {
+            "move_1h": -0.7845,
+            "move_24h": -0.6545,
+            "z_move_1h": 4.0,
+            "z_move_24h": 4.0,
+            "z_volume": 3.44,
+            "volume_ratio": 15.48,
+            "spread": 0.0010000000000000009,
+            "spread_pct": 0.025,
+            "liquidity": 625007.23181,
+            "volume_24h": 203034.989029,
+            "price": 0.04
+          },
+          "price": 0.04,
+          "ends_at": "2026-12-26T10:00:00Z",
+          "source_timestamp": "2026-12-19T15:42:16Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7775526",
+          "question": "Will the price of Bitcoin be above $46,000 on December 19?",
+          "url": "https://polymarket.com/market/bitcoin-above-46k-on-december-19-2026",
+          "category": "crypto",
+          "event_id": "1550353",
+          "event_title": "Bitcoin above ___ on December 19?",
+          "order_min_size": 5.0,
+          "score": 64,
+          "reasons": [
+            "1h move 0.9% is 2.8\u03c3 vs its category",
+            "24h move 71.2% is 4.0\u03c3 vs its category",
+            "24h volume 7.1\u00d7 the category median",
+            "1h and 24h moves point the same way",
+            "tight spread relative to price"
+          ],
+          "metrics": {
+            "move_1h": 0.009,
+            "move_24h": 0.7115,
+            "z_move_1h": 2.79,
+            "z_move_24h": 4.0,
+            "z_volume": 1.88,
+            "volume_ratio": 7.12,
+            "spread": 0.0010000000000000009,
+            "spread_pct": 0.001,
+            "liquidity": 42024.84921,
+            "volume_24h": 151698.272123,
+            "price": 0.9965
+          },
+          "price": 0.9965,
+          "ends_at": "2026-12-19T17:00:00Z",
+          "source_timestamp": "2026-12-19T15:42:16Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7494893",
+          "question": "Will Bitcoin dip to $40,000 in December?",
+          "url": "https://polymarket.com/market/will-bitcoin-dip-to-40k-in-december-2026",
+          "category": "crypto",
+          "event_id": "1488034",
+          "event_title": "What price will Bitcoin hit in December?",
+          "order_min_size": 5.0,
+          "score": 64,
+          "reasons": [
+            "1h move 1.1% is 3.8\u03c3 vs its category",
+            "24h move 13.9% is 2.9\u03c3 vs its category",
+            "24h volume 5.1\u00d7 the category median",
+            "1h and 24h moves point the same way",
+            "tight spread relative to price"
+          ],
+          "metrics": {
+            "move_1h": -0.0115,
+            "move_24h": -0.139,
+            "z_move_1h": 3.76,
+            "z_move_24h": 2.86,
+            "z_volume": 1.56,
+            "volume_ratio": 5.09,
+            "spread": 0.0010000000000000009,
+            "spread_pct": 0.0051,
+            "liquidity": 85957.08131,
+            "volume_24h": 108425.612647,
+            "price": 0.1975
+          },
+          "price": 0.1975,
+          "ends_at": "2027-01-01T05:00:00Z",
+          "source_timestamp": "2026-12-19T15:42:16Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7903091",
+          "question": "Valorant: Eintracht Frankfurt vs FUT Esports (BO3) - Project Blender Phase 3 Playoffs",
+          "url": "https://polymarket.com/market/val-sge-fut1-2026-12-19",
+          "category": "sports",
+          "event_id": "1582392",
+          "event_title": "Valorant: Eintracht Frankfurt vs FUT Esports (BO3) - Project Blender Phase 3 Playoffs",
+          "order_min_size": 5.0,
+          "score": 64,
+          "reasons": [
+            "1h move 30.4% is 4.0\u03c3 vs its category",
+            "24h move 66.5% is 4.0\u03c3 vs its category",
+            "24h volume 3.8\u00d7 the category median",
+            "1h and 24h moves point the same way",
+            "tight spread relative to price"
+          ],
+          "metrics": {
+            "move_1h": 0.3045,
+            "move_24h": 0.6645,
+            "z_move_1h": 4.0,
+            "z_move_24h": 4.0,
+            "z_volume": 1.67,
+            "volume_ratio": 3.79,
+            "spread": 0.0010000000000000009,
+            "spread_pct": 0.001,
+            "liquidity": 52669.48026,
+            "volume_24h": 49717.188703,
+            "price": 0.999
+          },
+          "price": 0.999,
+          "ends_at": "2026-12-19T19:15:00Z",
+          "source_timestamp": "2026-12-19T15:44:20Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "1339768",
+          "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+          "url": "https://polymarket.com/market/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+          "category": "crypto",
+          "event_id": "89502",
+          "event_title": "What price will Bitcoin hit in 2026?",
+          "order_min_size": 5.0,
+          "score": 60,
+          "reasons": [
+            "1h move 1.0% is 3.2\u03c3 vs its category",
+            "24h move 15.7% is 3.3\u03c3 vs its category",
+            "24h volume 4.8\u00d7 the category median",
+            "1h and 24h moves point the same way"
+          ],
+          "metrics": {
+            "move_1h": -0.01,
+            "move_24h": -0.1565,
+            "z_move_1h": 3.18,
+            "z_move_24h": 3.31,
+            "z_volume": 1.5,
+            "volume_ratio": 4.81,
+            "spread": 0.0020000000000000018,
+            "spread_pct": 0.0105,
+            "liquidity": 102632.834055322,
+            "volume_24h": 102493.542293,
+            "price": 0.191
+          },
+          "price": 0.191,
+          "ends_at": "2027-01-01T05:00:00Z",
+          "source_timestamp": "2026-12-19T15:42:16Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7819998",
+          "question": "Will Bitcoin reach $48,000 December 14-20?",
+          "url": "https://polymarket.com/market/will-bitcoin-reach-48k-december-14-20-2026",
+          "category": "crypto",
+          "event_id": "1558463",
+          "event_title": "What price will Bitcoin hit December 14-20?",
+          "order_min_size": 5.0,
+          "score": 60,
+          "reasons": [
+            "1h move 2.0% is 4.0\u03c3 vs its category",
+            "24h move 55.5% is 4.0\u03c3 vs its category",
+            "24h volume 4.8\u00d7 the category median",
+            "1h and 24h moves point the same way"
+          ],
+          "metrics": {
+            "move_1h": 0.02,
+            "move_24h": 0.555,
+            "z_move_1h": 4.0,
+            "z_move_24h": 4.0,
+            "z_volume": 1.5,
+            "volume_ratio": 4.81,
+            "spread": 0.010000000000000009,
+            "spread_pct": 0.0144,
+            "liquidity": 32036.7234,
+            "volume_24h": 102452.495058,
+            "price": 0.695
+          },
+          "price": 0.695,
+          "ends_at": "2026-12-21T05:00:00Z",
+          "source_timestamp": "2026-12-19T15:42:16Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7612069",
+          "question": "Will Bitcoin dip to $42,500 in December?",
+          "url": "https://polymarket.com/market/will-bitcoin-dip-to-42pt5k-in-december-2026-from-december-5",
+          "category": "crypto",
+          "event_id": "1488034",
+          "event_title": "What price will Bitcoin hit in December?",
+          "order_min_size": 5.0,
+          "score": 57,
+          "reasons": [
+            "1h move 0.9% is 2.6\u03c3 vs its category",
+            "24h move 24.8% is 4.0\u03c3 vs its category",
+            "24h volume 4.3\u00d7 the category median",
+            "tight spread relative to price"
+          ],
+          "metrics": {
+            "move_1h": 0.0085,
+            "move_24h": -0.2475,
+            "z_move_1h": 2.6,
+            "z_move_24h": 4.0,
+            "z_volume": 1.4,
+            "volume_ratio": 4.31,
+            "spread": 0.0010000000000000009,
+            "spread_pct": 0.0028,
+            "liquidity": 76324.19638,
+            "volume_24h": 91969.75876,
+            "price": 0.3555
+          },
+          "price": 0.3555,
+          "ends_at": "2027-01-01T05:00:00Z",
+          "source_timestamp": "2026-12-19T15:42:16Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7807995",
+          "question": "Will Ethereum reach $1,600 December 14-20?",
+          "url": "https://polymarket.com/market/will-ethereum-reach-1600-december-14-20-2026",
+          "category": "crypto",
+          "event_id": "1558485",
+          "event_title": "What price will Ethereum hit December 14-20?",
+          "order_min_size": 5.0,
+          "score": 54,
+          "reasons": [
+            "1h move 3.0% is 4.0\u03c3 vs its category",
+            "24h move 43.0% is 4.0\u03c3 vs its category",
+            "1h and 24h moves point the same way",
+            "tight spread relative to price"
+          ],
+          "metrics": {
+            "move_1h": 0.0305,
+            "move_24h": 0.4295,
+            "z_move_1h": 4.0,
+            "z_move_24h": 4.0,
+            "z_volume": 0.7,
+            "volume_ratio": 2.07,
+            "spread": 0.0010000000000000009,
+            "spread_pct": 0.0017,
+            "liquidity": 22619.00645,
+            "volume_24h": 44175.398842,
+            "price": 0.5905
+          },
+          "price": 0.5905,
+          "ends_at": "2026-12-21T05:00:00Z",
+          "source_timestamp": "2026-12-19T15:44:20Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7799394",
+          "question": "Will the price of Ethereum be above $1,500 on December 20?",
+          "url": "https://polymarket.com/market/ethereum-above-1500-on-december-20-2026",
+          "category": "crypto",
+          "event_id": "1555644",
+          "event_title": "Ethereum above ___ on December 20?",
+          "order_min_size": 5.0,
+          "score": 54,
+          "reasons": [
+            "1h move 1.7% is 4.0\u03c3 vs its category",
+            "24h move 39.5% is 4.0\u03c3 vs its category",
+            "1h and 24h moves point the same way",
+            "tight spread relative to price"
+          ],
+          "metrics": {
+            "move_1h": 0.0165,
+            "move_24h": 0.3945,
+            "z_move_1h": 4.0,
+            "z_move_24h": 4.0,
+            "z_volume": 0.63,
+            "volume_ratio": 1.93,
+            "spread": 0.009000000000000008,
+            "spread_pct": 0.01,
+            "liquidity": 21837.26413,
+            "volume_24h": 41102.55815,
+            "price": 0.9015
+          },
+          "price": 0.9015,
+          "ends_at": "2026-12-20T17:00:00Z",
+          "source_timestamp": "2026-12-19T15:44:20Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7903090",
+          "question": "Valorant: Eintracht Frankfurt vs FUT Esports - Map 2 Winner",
+          "url": "https://polymarket.com/market/val-sge-fut1-2026-12-19-game2",
+          "category": "sports",
+          "event_id": "1582392",
+          "event_title": "Valorant: Eintracht Frankfurt vs FUT Esports (BO3) - Project Blender Phase 3 Playoffs",
+          "order_min_size": 5.0,
+          "score": 54,
+          "reasons": [
+            "1h move 43.5% is 4.0\u03c3 vs its category",
+            "24h move 48.4% is 4.0\u03c3 vs its category",
+            "1h and 24h moves point the same way",
+            "tight spread relative to price"
+          ],
+          "metrics": {
+            "move_1h": 0.4345,
+            "move_24h": 0.4845,
+            "z_move_1h": 4.0,
+            "z_move_24h": 4.0,
+            "z_volume": 0.25,
+            "volume_ratio": 1.22,
+            "spread": 0.0010000000000000009,
+            "spread_pct": 0.001,
+            "liquidity": 48270.48806472,
+            "volume_24h": 16011.005146,
+            "price": 0.999
+          },
+          "price": 0.999,
+          "ends_at": "2026-12-19T19:15:00Z",
+          "source_timestamp": "2026-12-19T15:44:20Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7891432",
+          "question": "PDC World Championship: Krzysztof Ratajski vs Jim Long",
+          "url": "https://polymarket.com/market/pdcdarts-ratajsk-long-2026-12-19",
+          "category": "sports",
+          "event_id": "1579832",
+          "event_title": "PDC World Championship: Krzysztof Ratajski vs Jim Long",
+          "order_min_size": 5.0,
+          "score": 54,
+          "reasons": [
+            "1h move 8.5% is 3.1\u03c3 vs its category",
+            "24h move 17.4% is 4.0\u03c3 vs its category",
+            "1h and 24h moves point the same way",
+            "tight spread relative to price"
+          ],
+          "metrics": {
+            "move_1h": 0.0845,
+            "move_24h": 0.1745,
+            "z_move_1h": 3.13,
+            "z_move_24h": 4.0,
+            "z_volume": -0.62,
+            "volume_ratio": 0.61,
+            "spread": 0.0010000000000000009,
+            "spread_pct": 0.001,
+            "liquidity": 65222.11972,
+            "volume_24h": 7981.224708,
+            "price": 0.999
+          },
+          "price": 0.999,
+          "ends_at": "2026-12-26T14:30:00Z",
+          "source_timestamp": "2026-12-19T15:42:16Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7858533",
+          "question": "Sri Lanka Tour of India ODIs: India vs Sri Lanka",
+          "url": "https://polymarket.com/market/crint-ind-lka-2026-12-19",
+          "category": "sports",
+          "event_id": "1570600",
+          "event_title": "Sri Lanka Tour of India ODIs: India vs Sri Lanka",
+          "order_min_size": 5.0,
+          "score": 52,
+          "reasons": [
+            "24h move 23.4% is 4.0\u03c3 vs its category",
+            "24h volume $138,208.96 is 10.5\u00d7 the category median",
+            "1h and 24h moves point the same way",
+            "tight spread relative to price"
+          ],
+          "metrics": {
+            "move_1h": 0.0115,
+            "move_24h": 0.2345,
+            "z_move_1h": -0.16,
+            "z_move_24h": 4.0,
+            "z_volume": 2.96,
+            "volume_ratio": 10.54,
+            "spread": 0.0010000000000000009,
+            "spread_pct": 0.001,
+            "liquidity": 53473.023851,
+            "volume_24h": 138208.961865,
+            "price": 0.999
+          },
+          "price": 0.999,
+          "ends_at": "2026-12-26T08:30:00Z",
+          "source_timestamp": "2026-12-19T15:42:16Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "6439063",
+          "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
+          "url": "https://polymarket.com/market/will-avengers-doomsday-opening-weekend-box-office-be-between-360m-and-400m",
+          "category": "culture",
+          "event_id": "1285841",
+          "event_title": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+          "order_min_size": 5.0,
+          "score": 51,
+          "reasons": [
+            "1h move 6.2% is 4.0\u03c3 vs its category",
+            "24h move 11.5% is 2.5\u03c3 vs its category",
+            "24h volume 3.2\u00d7 the category median"
+          ],
+          "metrics": {
+            "move_1h": -0.0625,
+            "move_24h": 0.1145,
+            "z_move_1h": 4.0,
+            "z_move_24h": 2.55,
+            "z_volume": 0.89,
+            "volume_ratio": 3.23,
+            "spread": 0.04799999999999993,
+            "spread_pct": 0.0711,
+            "liquidity": 25628.856418271,
+            "volume_24h": 73280.436532,
+            "price": 0.675
+          },
+          "price": 0.675,
+          "ends_at": "2026-12-20T12:00:00Z",
+          "source_timestamp": "2026-12-19T15:42:16Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7913227",
+          "question": "Counter-Strike: B8 vs HOTU (BO3) - DraculaN Playoffs",
+          "url": "https://polymarket.com/market/cs2-b8-hotu-2026-12-19",
+          "category": "sports",
+          "event_id": "1584216",
+          "event_title": "Counter-Strike: B8 vs HOTU (BO3) - DraculaN Playoffs",
+          "order_min_size": 5.0,
+          "score": 50,
+          "reasons": [
+            "1h move 53.4% is 4.0\u03c3 vs its category",
+            "24h volume $1,439,520.03 is 109.7\u00d7 the category median",
+            "tight spread relative to price"
+          ],
+          "metrics": {
+            "move_1h": 0.5345,
+            "move_24h": 0.0,
+            "z_move_1h": 4.0,
+            "z_move_24h": -0.67,
+            "z_volume": 4.0,
+            "volume_ratio": 109.75,
+            "spread": 0.0010000000000000009,
+            "spread_pct": 0.001,
+            "liquidity": 773622.81625,
+            "volume_24h": 1439520.03106,
+            "price": 0.999
+          },
+          "price": 0.999,
+          "ends_at": "2026-12-19T18:00:00Z",
+          "source_timestamp": "2026-12-19T15:42:16Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7799425",
+          "question": "Will the price of Bitcoin be above $46,000 on December 20?",
+          "url": "https://polymarket.com/market/bitcoin-above-46k-on-december-20-2026",
+          "category": "crypto",
+          "event_id": "1555647",
+          "event_title": "Bitcoin above ___ on December 20?",
+          "order_min_size": 5.0,
+          "score": 50,
+          "reasons": [
+            "1h move 2.0% is 4.0\u03c3 vs its category",
+            "24h move 53.0% is 4.0\u03c3 vs its category",
+            "1h and 24h moves point the same way"
+          ],
+          "metrics": {
+            "move_1h": 0.02,
+            "move_24h": 0.53,
+            "z_move_1h": 4.0,
+            "z_move_24h": 4.0,
+            "z_volume": 0.95,
+            "volume_ratio": 2.7,
+            "spread": 0.010000000000000009,
+            "spread_pct": 0.0113,
+            "liquidity": 25020.2901,
+            "volume_24h": 57471.75853,
+            "price": 0.885
+          },
+          "price": 0.885,
+          "ends_at": "2026-12-20T17:00:00Z",
+          "source_timestamp": "2026-12-19T15:44:20Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7775467",
+          "question": "Will the price of Bitcoin be between $46,000 and $48,000 on December 19?",
+          "url": "https://polymarket.com/market/will-the-price-of-bitcoin-be-between-46000-48000-on-december-19-2026",
+          "category": "crypto",
+          "event_id": "1550312",
+          "event_title": "Bitcoin price on December 19?",
+          "order_min_size": 5.0,
+          "score": 50,
+          "reasons": [
+            "1h move 3.5% is 4.0\u03c3 vs its category",
+            "24h move 69.0% is 4.0\u03c3 vs its category",
+            "1h and 24h moves point the same way"
+          ],
+          "metrics": {
+            "move_1h": 0.035,
+            "move_24h": 0.69,
+            "z_move_1h": 4.0,
+            "z_move_24h": 4.0,
+            "z_volume": 0.7,
+            "volume_ratio": 2.07,
+            "spread": 0.020000000000000018,
+            "spread_pct": 0.0211,
+            "liquidity": 19886.1124,
+            "volume_24h": 44194.683489,
+            "price": 0.95
+          },
+          "price": 0.95,
+          "ends_at": "2026-12-19T17:00:00Z",
+          "source_timestamp": "2026-12-19T15:44:20Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "2467467",
+          "question": "Will Solana dip to $50 by December 31, 2026?",
+          "url": "https://polymarket.com/market/will-solana-dip-to-50-by-december-31-2026-from-june-8",
+          "category": "crypto",
+          "event_id": "89525",
+          "event_title": "What price will Solana hit in 2026?",
+          "order_min_size": 5.0,
+          "score": 50,
+          "reasons": [
+            "1h move 1.1% is 3.4\u03c3 vs its category",
+            "24h move 25.7% is 4.0\u03c3 vs its category",
+            "1h and 24h moves point the same way"
+          ],
+          "metrics": {
+            "move_1h": -0.0105,
+            "move_24h": -0.257,
+            "z_move_1h": 3.37,
+            "z_move_24h": 4.0,
+            "z_volume": 0.67,
+            "volume_ratio": 2.01,
+            "spread": 0.03,
+            "spread_pct": 0.1579,
+            "liquidity": 18487.97314,
+            "volume_24h": 42757.832919,
+            "price": 0.19
+          },
+          "price": 0.19,
+          "ends_at": "2027-01-01T05:00:00Z",
+          "source_timestamp": "2026-12-19T15:44:20Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7494928",
+          "question": "Will Solana dip to $50 in December?",
+          "url": "https://polymarket.com/market/will-solana-dip-to-50-in-december-2026",
+          "category": "crypto",
+          "event_id": "1488036",
+          "event_title": "What price will Solana hit in December?",
+          "order_min_size": 5.0,
+          "score": 50,
+          "reasons": [
+            "1h move 1.0% is 3.2\u03c3 vs its category",
+            "24h move 24.0% is 4.0\u03c3 vs its category",
+            "1h and 24h moves point the same way"
+          ],
+          "metrics": {
+            "move_1h": -0.01,
+            "move_24h": -0.24,
+            "z_move_1h": 3.18,
+            "z_move_24h": 4.0,
+            "z_volume": 0.18,
+            "volume_ratio": 1.21,
+            "spread": 0.01999999999999999,
+            "spread_pct": 0.1,
+            "liquidity": 19114.1821,
+            "volume_24h": 25733.698619,
+            "price": 0.2
+          },
+          "price": 0.2,
+          "ends_at": "2027-01-01T05:00:00Z",
+          "source_timestamp": "2026-12-19T15:44:20Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7580709",
+          "question": "Will Ethereum reach $1,600 in December?",
+          "url": "https://polymarket.com/market/will-ethereum-reach-1600-in-december-2026",
+          "category": "crypto",
+          "event_id": "1488035",
+          "event_title": "What price will Ethereum hit in December?",
+          "order_min_size": 5.0,
+          "score": 50,
+          "reasons": [
+            "1h move 1.0% is 3.2\u03c3 vs its category",
+            "24h move 27.0% is 4.0\u03c3 vs its category",
+            "1h and 24h moves point the same way"
+          ],
+          "metrics": {
+            "move_1h": 0.01,
+            "move_24h": 0.27,
+            "z_move_1h": 3.18,
+            "z_move_24h": 4.0,
+            "z_volume": -0.17,
+            "volume_ratio": 0.84,
+            "spread": 0.010000000000000009,
+            "spread_pct": 0.0117,
+            "liquidity": 45230.6884,
+            "volume_24h": 17922.062695,
+            "price": 0.855
+          },
+          "price": 0.855,
+          "ends_at": "2027-01-01T05:00:00Z",
+          "source_timestamp": "2026-12-19T15:44:20Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7819119",
+          "question": "Will the price of Bitcoin be above $48,000 on December 21?",
+          "url": "https://polymarket.com/market/bitcoin-above-48k-on-december-21-2026",
+          "category": "crypto",
+          "event_id": "1561072",
+          "event_title": "Bitcoin above ___ on December 21?",
+          "order_min_size": 5.0,
+          "score": 50,
+          "reasons": [
+            "1h move 2.0% is 4.0\u03c3 vs its category",
+            "24h move 25.5% is 4.0\u03c3 vs its category",
+            "1h and 24h moves point the same way"
+          ],
+          "metrics": {
+            "move_1h": 0.02,
+            "move_24h": 0.255,
+            "z_move_1h": 4.0,
+            "z_move_24h": 4.0,
+            "z_volume": -0.18,
+            "volume_ratio": 0.83,
+            "spread": 0.010000000000000009,
+            "spread_pct": 0.0267,
+            "liquidity": 29063.4528,
+            "volume_24h": 17651.330236,
+            "price": 0.375
+          },
+          "price": 0.375,
+          "ends_at": "2026-12-21T17:00:00Z",
+          "source_timestamp": "2026-12-19T15:44:20Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7775527",
+          "question": "Will the price of Ethereum be between $1,500 and $1,600 on December 19?",
+          "url": "https://polymarket.com/market/will-the-price-of-ethereum-be-between-1500-1600-on-december-19-2026",
+          "category": "crypto",
+          "event_id": "1550344",
+          "event_title": "Ethereum price on December 19?",
+          "order_min_size": 5.0,
+          "score": 50,
+          "reasons": [
+            "1h move 3.2% is 4.0\u03c3 vs its category",
+            "24h move 55.1% is 4.0\u03c3 vs its category",
+            "1h and 24h moves point the same way"
+          ],
+          "metrics": {
+            "move_1h": 0.0325,
+            "move_24h": 0.5515,
+            "z_move_1h": 4.0,
+            "z_move_24h": 4.0,
+            "z_volume": -0.21,
+            "volume_ratio": 0.8,
+            "spread": 0.030000000000000027,
+            "spread_pct": 0.0307,
+            "liquidity": 9816.28239,
+            "volume_24h": 17040.380631,
+            "price": 0.977
+          },
+          "price": 0.977,
+          "ends_at": "2026-12-19T17:00:00Z",
+          "source_timestamp": "2026-12-19T15:44:20Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7899675",
+          "question": "Bitcoin Up or Down - December 19, 8:00AM-12:00PM ET",
+          "url": "https://polymarket.com/market/btc-updown-4h-1797685200",
+          "category": "crypto",
+          "event_id": "1582045",
+          "event_title": "Bitcoin Up or Down - December 19, 8:00AM-12:00PM ET",
+          "order_min_size": 5.0,
+          "score": 50,
+          "reasons": [
+            "1h move 15.5% is 4.0\u03c3 vs its category",
+            "24h move 27.5% is 4.0\u03c3 vs its category",
+            "1h and 24h moves point the same way"
+          ],
+          "metrics": {
+            "move_1h": 0.155,
+            "move_24h": 0.275,
+            "z_move_1h": 4.0,
+            "z_move_24h": 4.0,
+            "z_volume": -0.73,
+            "volume_ratio": 0.46,
+            "spread": 0.010000000000000009,
+            "spread_pct": 0.0129,
+            "liquidity": 8752.3293,
+            "volume_24h": 9893.37408,
+            "price": 0.775
+          },
+          "price": 0.775,
+          "ends_at": "2026-12-19T17:00:00Z",
+          "source_timestamp": "2026-12-19T15:42:16Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7903261",
+          "question": "Bitcoin Up or Down - December 19, 10:00AM-11:00AM ET",
+          "url": "https://polymarket.com/market/btc-updown-1h-1797692400",
+          "category": "crypto",
+          "event_id": "1582454",
+          "event_title": "Bitcoin Up or Down - December 19, 10:00AM-11:00AM ET",
+          "order_min_size": 5.0,
+          "score": 50,
+          "reasons": [
+            "1h move 25.0% is 4.0\u03c3 vs its category",
+            "24h move 15.0% is 3.1\u03c3 vs its category",
+            "1h and 24h moves point the same way"
+          ],
+          "metrics": {
+            "move_1h": 0.25,
+            "move_24h": 0.15,
+            "z_move_1h": 4.0,
+            "z_move_24h": 3.14,
+            "z_volume": -0.78,
+            "volume_ratio": 0.44,
+            "spread": 0.010000000000000009,
+            "spread_pct": 0.0134,
+            "liquidity": 8416.8303,
+            "volume_24h": 9447.56979,
+            "price": 0.745
+          },
+          "price": 0.745,
+          "ends_at": "2026-12-19T16:00:00Z",
+          "source_timestamp": "2026-12-19T15:42:16Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7799393",
+          "question": "Will the price of Bitcoin be between $46,000 and $48,000 on December 20?",
+          "url": "https://polymarket.com/market/will-the-price-of-bitcoin-be-between-46000-48000-on-december-20-2026",
+          "category": "crypto",
+          "event_id": "1555645",
+          "event_title": "Bitcoin price on December 20?",
+          "order_min_size": 5.0,
+          "score": 50,
+          "reasons": [
+            "1h move 1.0% is 3.2\u03c3 vs its category",
+            "24h move 29.0% is 4.0\u03c3 vs its category",
+            "1h and 24h moves point the same way"
+          ],
+          "metrics": {
+            "move_1h": 0.01,
+            "move_24h": 0.29,
+            "z_move_1h": 3.18,
+            "z_move_24h": 4.0,
+            "z_volume": -0.89,
+            "volume_ratio": 0.4,
+            "spread": 0.020000000000000018,
+            "spread_pct": 0.0333,
+            "liquidity": 24357.4983,
+            "volume_24h": 8436.878327,
+            "price": 0.6
+          },
+          "price": 0.6,
+          "ends_at": "2026-12-20T17:00:00Z",
+          "source_timestamp": "2026-12-19T15:42:16Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7819117",
+          "question": "Will the price of Bitcoin be above $46,000 on December 21?",
+          "url": "https://polymarket.com/market/bitcoin-above-46k-on-december-21-2026",
+          "category": "crypto",
+          "event_id": "1561072",
+          "event_title": "Bitcoin above ___ on December 21?",
+          "order_min_size": 5.0,
+          "score": 50,
+          "reasons": [
+            "1h move 1.5% is 4.0\u03c3 vs its category",
+            "24h move 35.5% is 4.0\u03c3 vs its category",
+            "1h and 24h moves point the same way"
+          ],
+          "metrics": {
+            "move_1h": 0.015,
+            "move_24h": 0.355,
+            "z_move_1h": 4.0,
+            "z_move_24h": 4.0,
+            "z_volume": -1.12,
+            "volume_ratio": 0.31,
+            "spread": 0.010000000000000009,
+            "spread_pct": 0.0132,
+            "liquidity": 29724.6391,
+            "volume_24h": 6646.064541,
+            "price": 0.755
+          },
+          "price": 0.755,
+          "ends_at": "2026-12-21T17:00:00Z",
+          "source_timestamp": "2026-12-19T15:42:16Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7799396",
+          "question": "Will the price of Bitcoin be between $48,000 and $50,000 on December 20?",
+          "url": "https://polymarket.com/market/will-the-price-of-bitcoin-be-between-48000-50000-on-december-20-2026",
+          "category": "crypto",
+          "event_id": "1555645",
+          "event_title": "Bitcoin price on December 20?",
+          "order_min_size": 5.0,
+          "score": 50,
+          "reasons": [
+            "1h move 1.2% is 4.0\u03c3 vs its category",
+            "24h move 20.7% is 4.0\u03c3 vs its category",
+            "1h and 24h moves point the same way"
+          ],
+          "metrics": {
+            "move_1h": 0.0125,
+            "move_24h": 0.207,
+            "z_move_1h": 4.0,
+            "z_move_24h": 4.0,
+            "z_volume": -1.13,
+            "volume_ratio": 0.31,
+            "spread": 0.031,
+            "spread_pct": 0.1247,
+            "liquidity": 21335.35877,
+            "volume_24h": 6574.179941,
+            "price": 0.2485
+          },
+          "price": 0.2485,
+          "ends_at": "2026-12-20T17:00:00Z",
+          "source_timestamp": "2026-12-19T15:42:16Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "1818700",
+          "question": "Mark Ruffalo as Hulk?",
+          "url": "https://polymarket.com/market/mark-ruffalo-as-hulk",
+          "category": "other",
+          "event_id": "333162",
+          "event_title": "Which characters will appear in Avengers: Doomsday?",
+          "order_min_size": 5.0,
+          "score": 49,
+          "reasons": [
+            "24h move 18.1% is 4.0\u03c3 vs its category",
+            "24h volume $459,838.98 is 35.8\u00d7 the category median",
+            "tight spread relative to price",
+            "404 comments on the event"
+          ],
+          "metrics": {
+            "move_1h": 0.0,
+            "move_24h": 0.1815,
+            "z_move_1h": 0.0,
+            "z_move_24h": 4.0,
+            "z_volume": 4.0,
+            "volume_ratio": 35.81,
+            "spread": 0.0010000000000000009,
+            "spread_pct": 0.001,
+            "liquidity": 703977.58205,
+            "volume_24h": 459838.983883,
+            "price": 0.999
+          },
+          "price": 0.999,
+          "ends_at": "2027-07-01T03:59:00Z",
+          "source_timestamp": "2026-12-19T15:42:16Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7730636",
+          "question": "Robert Downey Jr. as Iron Man?",
+          "url": "https://polymarket.com/market/robert-downey-jrpt-as-iron-man",
+          "category": "other",
+          "event_id": "333162",
+          "event_title": "Which characters will appear in Avengers: Doomsday?",
+          "order_min_size": 5.0,
+          "score": 49,
+          "reasons": [
+            "24h move 26.5% is 4.0\u03c3 vs its category",
+            "24h volume $311,298.88 is 24.2\u00d7 the category median",
+            "tight spread relative to price",
+            "404 comments on the event"
+          ],
+          "metrics": {
+            "move_1h": 0.0,
+            "move_24h": 0.2645,
+            "z_move_1h": 0.0,
+            "z_move_24h": 4.0,
+            "z_volume": 4.0,
+            "volume_ratio": 24.24,
+            "spread": 0.0010000000000000009,
+            "spread_pct": 0.001,
+            "liquidity": 721702.005894002,
+            "volume_24h": 311298.884396,
+            "price": 0.999
+          },
+          "price": 0.999,
+          "ends_at": "2027-07-01T03:59:00Z",
+          "source_timestamp": "2026-12-19T15:40:18Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7860102",
+          "question": "India Women Tour of South Africa ODIs: South Africa Women vs India Women",
+          "url": "https://polymarket.com/market/crint-zafw-indw-2026-12-19",
+          "category": "sports",
+          "event_id": "1571143",
+          "event_title": "India Women Tour of South Africa ODIs: South Africa Women vs India Women",
+          "order_min_size": 5.0,
+          "score": 48,
+          "reasons": [
+            "1h move 7.0% is 2.5\u03c3 vs its category",
+            "24h move 28.5% is 4.0\u03c3 vs its category",
+            "1h and 24h moves point the same way"
+          ],
+          "metrics": {
+            "move_1h": -0.07,
+            "move_24h": -0.285,
+            "z_move_1h": 2.47,
+            "z_move_24h": 4.0,
+            "z_volume": -0.06,
+            "volume_ratio": 0.96,
+            "spread": 0.009999999999999995,
+            "spread_pct": 0.087,
+            "liquidity": 76501.45325526,
+            "volume_24h": 12541.24261,
+            "price": 0.115
+          },
+          "price": 0.115,
+          "ends_at": "2026-12-26T12:00:00Z",
+          "source_timestamp": "2026-12-19T15:42:16Z",
+          "synthetic": false,
+          "regime": null
+        },
+        {
+          "market_id": "7807919",
+          "question": "Will Bitcoin reach $50,000 December 14-20?",
+          "url": "https://polymarket.com/market/will-bitcoin-reach-50k-december-14-20-2026",
+          "category": "crypto",
+          "event_id": "1558463",
+          "event_title": "What price will Bitcoin hit December 14-20?",
+          "order_min_size": 5.0,
+          "score": 46,
+          "reasons": [
+            "1h move 0.8% is 2.4\u03c3 vs its category",
+            "24h move 11.2% is 2.2\u03c3 vs its category",
+            "24h volume 4.0\u00d7 the category median"
+          ],
+          "metrics": {
+            "move_1h": -0.008,
+            "move_24h": 0.112,
+            "z_move_1h": 2.41,
+            "z_move_24h": 2.18,
+            "z_volume": 1.33,
+            "volume_ratio": 4.0,
+            "spread": 0.003999999999999976,
+            "spread_pct": 0.0282,
+            "liquidity": 40446.10846,
+            "volume_24h": 85357.787621,
+            "price": 0.142
+          },
+          "price": 0.142,
+          "ends_at": "2026-12-21T05:00:00Z",
+          "source_timestamp": "2026-12-19T15:42:16Z",
+          "synthetic": false,
+          "regime": null
+        }
+      ],
+      "risks": [],
+      "next_step": "News agent: attach dated sources to each watchlist item.",
+      "meta": {
+        "universe_size": 798,
+        "universe_source": "live",
+        "universe_label": "LIVE PUBLIC DATA",
+        "fetched_at": "2026-12-19T15:46:13Z",
+        "source_note": "Gamma /markets ordered by 24h volume, 10 page(s)",
+        "scored_count": 170,
+        "shortlist": [
+          {
+            "market_id": "7903007",
+            "category": "sports",
+            "score": 72
+          },
+          {
+            "market_id": "7775526",
+            "category": "crypto",
+            "score": 64
+          },
+          {
+            "market_id": "7494893",
+            "category": "crypto",
+            "score": 64
+          },
+          {
+            "market_id": "7903091",
+            "category": "sports",
+            "score": 64
+          },
+          {
+            "market_id": "1339768",
+            "category": "crypto",
+            "score": 60
+          },
+          {
+            "market_id": "7819998",
+            "category": "crypto",
+            "score": 60
+          },
+          {
+            "market_id": "7612069",
+            "category": "crypto",
+            "score": 57
+          },
+          {
+            "market_id": "7807995",
+            "category": "crypto",
+            "score": 54
+          },
+          {
+            "market_id": "7799394",
+            "category": "crypto",
+            "score": 54
+          },
+          {
+            "market_id": "7903090",
+            "category": "sports",
+            "score": 54
+          },
+          {
+            "market_id": "7891432",
+            "category": "sports",
+            "score": 54
+          },
+          {
+            "market_id": "7858533",
+            "category": "sports",
+            "score": 52
+          },
+          {
+            "market_id": "6439063",
+            "category": "culture",
+            "score": 51
+          },
+          {
+            "market_id": "7913227",
+            "category": "sports",
+            "score": 50
+          },
+          {
+            "market_id": "7799425",
+            "category": "crypto",
+            "score": 50
+          },
+          {
+            "market_id": "7775467",
+            "category": "crypto",
+            "score": 50
+          },
+          {
+            "market_id": "2467467",
+            "category": "crypto",
+            "score": 50
+          },
+          {
+            "market_id": "7494928",
+            "category": "crypto",
+            "score": 50
+          },
+          {
+            "market_id": "7580709",
+            "category": "crypto",
+            "score": 50
+          },
+          {
+            "market_id": "7819119",
+            "category": "crypto",
+            "score": 50
+          },
+          {
+            "market_id": "7775527",
+            "category": "crypto",
+            "score": 50
+          },
+          {
+            "market_id": "7899675",
+            "category": "crypto",
+            "score": 50
+          },
+          {
+            "market_id": "7903261",
+            "category": "crypto",
+            "score": 50
+          },
+          {
+            "market_id": "7799393",
+            "category": "crypto",
+            "score": 50
+          },
+          {
+            "market_id": "7819117",
+            "category": "crypto",
+            "score": 50
+          },
+          {
+            "market_id": "7799396",
+            "category": "crypto",
+            "score": 50
+          },
+          {
+            "market_id": "1818700",
+            "category": "other",
+            "score": 49
+          },
+          {
+            "market_id": "7730636",
+            "category": "other",
+            "score": 49
+          },
+          {
+            "market_id": "7860102",
+            "category": "sports",
+            "score": 48
+          },
+          {
+            "market_id": "7807919",
+            "category": "crypto",
+            "score": 46
+          }
+        ],
+        "excluded": {
+          "quality": 385,
+          "data": 0,
+          "low_signal": 243,
+          "invalid": 0
+        },
+        "data_gaps": {
+          "missing_price": 0,
+          "missing_volume": 0
+        },
+        "categories": {
+          "sports": 342,
+          "other": 207,
+          "econ": 7,
+          "politics": 75,
+          "crypto": 122,
+          "weather": 20,
+          "culture": 25
+        },
+        "methodology": "Robust z-scores (median/MAD) of |1h move|, |24h move| and log 24h volume against the same category. No forecast is produced; the list is an attention filter only."
+      }
+    },
+    "news": {
+      "agent": "news",
+      "label": "NEWS",
+      "timestamp_utc": "2026-12-19T15:46:14Z",
+      "status": "needs_data",
+      "summary": "Checked sources for 30 watchlist markets; 0 have at least one usable headline.",
+      "evidence": [
+        {
+          "market_id": "7903007",
+          "question": "Guanzate: Stefano Travaglia vs Svyatoslav Gulin",
+          "query": "Guanzate Stefano Travaglia vs Svyatoslav Gulin",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7775526",
+          "question": "Will the price of Bitcoin be above $46,000 on December 19?",
+          "query": "Bitcoin December 19 price $46 000",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7494893",
+          "question": "Will Bitcoin dip to $40,000 in December?",
+          "query": "What price Bitcoin hit December dip $40",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7903091",
+          "question": "Valorant: Eintracht Frankfurt vs FUT Esports (BO3) - Project Blender Phase 3 Playoffs",
+          "query": "Valorant Eintracht Frankfurt vs FUT Esports BO3",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "1339768",
+          "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+          "query": "What price Bitcoin hit 2026 dip $40",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7819998",
+          "question": "Will Bitcoin reach $48,000 December 14-20?",
+          "query": "What price Bitcoin hit December 14-20 reach",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7612069",
+          "question": "Will Bitcoin dip to $42,500 in December?",
+          "query": "What price Bitcoin hit December dip $42",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7807995",
+          "question": "Will Ethereum reach $1,600 December 14-20?",
+          "query": "What price Ethereum hit December 14-20 reach",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7799394",
+          "question": "Will the price of Ethereum be above $1,500 on December 20?",
+          "query": "Ethereum December 20 price $1 500",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7903090",
+          "question": "Valorant: Eintracht Frankfurt vs FUT Esports - Map 2 Winner",
+          "query": "Valorant Eintracht Frankfurt vs FUT Esports BO3",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7891432",
+          "question": "PDC World Championship: Krzysztof Ratajski vs Jim Long",
+          "query": "PDC World Championship Krzysztof Ratajski vs Jim",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7858533",
+          "question": "Sri Lanka Tour of India ODIs: India vs Sri Lanka",
+          "query": "Sri Lanka Tour India ODIs vs",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "6439063",
+          "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
+          "query": "Avengers Doomsday Opening Weekend Box Office between",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7913227",
+          "question": "Counter-Strike: B8 vs HOTU (BO3) - DraculaN Playoffs",
+          "query": "Counter-Strike B8 vs HOTU BO3 DraculaN Playoffs",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7799425",
+          "question": "Will the price of Bitcoin be above $46,000 on December 20?",
+          "query": "Bitcoin December 20 price $46 000",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7775467",
+          "question": "Will the price of Bitcoin be between $46,000 and $48,000 on December 19?",
+          "query": "Bitcoin price December 19 between $46 000",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "2467467",
+          "question": "Will Solana dip to $50 by December 31, 2026?",
+          "query": "What price Solana hit 2026 dip $50",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7494928",
+          "question": "Will Solana dip to $50 in December?",
+          "query": "What price Solana hit December dip $50",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7580709",
+          "question": "Will Ethereum reach $1,600 in December?",
+          "query": "What price Ethereum hit December reach $1",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7819119",
+          "question": "Will the price of Bitcoin be above $48,000 on December 21?",
+          "query": "Bitcoin December 21 price $48 000",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7775527",
+          "question": "Will the price of Ethereum be between $1,500 and $1,600 on December 19?",
+          "query": "Ethereum price December 19 between $1 500",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7899675",
+          "question": "Bitcoin Up or Down - December 19, 8:00AM-12:00PM ET",
+          "query": "Bitcoin Up Down December 19 00AM-12 00PM",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7903261",
+          "question": "Bitcoin Up or Down - December 19, 10:00AM-11:00AM ET",
+          "query": "Bitcoin Up Down December 19 10 00AM-11",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7799393",
+          "question": "Will the price of Bitcoin be between $46,000 and $48,000 on December 20?",
+          "query": "Bitcoin price December 20 between $46 000",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7819117",
+          "question": "Will the price of Bitcoin be above $46,000 on December 21?",
+          "query": "Bitcoin December 21 price $46 000",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7799396",
+          "question": "Will the price of Bitcoin be between $48,000 and $50,000 on December 20?",
+          "query": "Bitcoin price December 20 between $48 000",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "1818700",
+          "question": "Mark Ruffalo as Hulk?",
+          "query": "Which characters appear Avengers Doomsday Mark Ruffalo",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7730636",
+          "question": "Robert Downey Jr. as Iron Man?",
+          "query": "Which characters appear Avengers Doomsday Robert Downey",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7860102",
+          "question": "India Women Tour of South Africa ODIs: South Africa Women vs India Women",
+          "query": "India Women Tour South Africa ODIs vs",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        },
+        {
+          "market_id": "7807919",
+          "question": "Will Bitcoin reach $50,000 December 14-20?",
+          "query": "What price Bitcoin hit December 14-20 reach",
+          "source_count": 0,
+          "sources": [],
+          "headline_count": 0,
+          "fresh_count": 0,
+          "direct_count": 0,
+          "tone": "unknown",
+          "keyword_tone": "neutral",
+          "tone_counts": {
+            "constructive": 0,
+            "cautious": 0,
+            "neutral": 0
+          },
+          "direction_basis": "keyword polarity applied to the first outcome label; may not fit inverted questions",
+          "event_risk": "unknown",
+          "flags": [
+            "NO_SOURCES"
+          ],
+          "items": [],
+          "error": "request failed for https://news.google.com/rss/search: HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "risks": [
+        "No usable dated sources for \"Guanzate: Stefano Travaglia vs Svyatoslav Gulin\".",
+        "No usable dated sources for \"Will the price of Bitcoin be above $46,000 on December 19?\".",
+        "No usable dated sources for \"Will Bitcoin dip to $40,000 in December?\".",
+        "No usable dated sources for \"Valorant: Eintracht Frankfurt vs FUT Esports (BO3) - Project Blender Phase 3 Playoffs\".",
+        "No usable dated sources for \"Will Bitcoin dip to $40,000 by December 31, 2026?\".",
+        "No usable dated sources for \"Will Bitcoin reach $48,000 December 14-20?\".",
+        "No usable dated sources for \"Will Bitcoin dip to $42,500 in December?\".",
+        "No usable dated sources for \"Will Ethereum reach $1,600 December 14-20?\".",
+        "No usable dated sources for \"Will the price of Ethereum be above $1,500 on December 20?\".",
+        "No usable dated sources for \"Valorant: Eintracht Frankfurt vs FUT Esports - Map 2 Winner\".",
+        "No usable dated sources for \"PDC World Championship: Krzysztof Ratajski vs Jim Long\".",
+        "No usable dated sources for \"Sri Lanka Tour of India ODIs: India vs Sri Lanka\".",
+        "No usable dated sources for \"Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?\".",
+        "No usable dated sources for \"Counter-Strike: B8 vs HOTU (BO3) - DraculaN Playoffs\".",
+        "No usable dated sources for \"Will the price of Bitcoin be above $46,000 on December 20?\".",
+        "No usable dated sources for \"Will the price of Bitcoin be between $46,000 and $48,000 on December 19?\".",
+        "No usable dated sources for \"Will Solana dip to $50 by December 31, 2026?\".",
+        "No usable dated sources for \"Will Solana dip to $50 in December?\".",
+        "No usable dated sources for \"Will Ethereum reach $1,600 in December?\".",
+        "No usable dated sources for \"Will the price of Bitcoin be above $48,000 on December 21?\".",
+        "No usable dated sources for \"Will the price of Ethereum be between $1,500 and $1,600 on December 19?\".",
+        "No usable dated sources for \"Bitcoin Up or Down - December 19, 8:00AM-12:00PM ET\".",
+        "No usable dated sources for \"Bitcoin Up or Down - December 19, 10:00AM-11:00AM ET\".",
+        "No usable dated sources for \"Will the price of Bitcoin be between $46,000 and $48,000 on December 20?\".",
+        "No usable dated sources for \"Will the price of Bitcoin be above $46,000 on December 21?\".",
+        "No usable dated sources for \"Will the price of Bitcoin be between $48,000 and $50,000 on December 20?\".",
+        "No usable dated sources for \"Mark Ruffalo as Hulk?\".",
+        "No usable dated sources for \"Robert Downey Jr. as Iron Man?\".",
+        "No usable dated sources for \"India Women Tour of South Africa ODIs: South Africa Women vs India Women\".",
+        "No usable dated sources for \"Will Bitcoin reach $50,000 December 14-20?\".",
+        "No watchlist market has a fresh, dated source.",
+        "Desk rule: a trade plan requires at least one fresh source. Markets with NO_SOURCES are dropped by Strategy."
+      ],
+      "next_step": "Charts agent: review the price series for the markets that carry sources.",
+      "meta": {
+        "fetched": 30,
+        "failed": 30,
+        "markets_with_sources": 0,
+        "covered_market_ids": [],
+        "headline_policy": "Headlines are claims, not verified facts. Items are flagged speculative when they use words like may, reportedly or analysts expect. No article is summarised beyond its title, so no detail is invented.",
+        "require_news": true
+      }
+    },
+    "boss": {
+      "agent": "boss",
+      "label": "BOSS",
+      "timestamp_utc": "2026-12-19T15:54:03Z",
+      "status": "complete",
+      "summary": "Halted at NEWS because the stage returned needs_data. No trade is approved.",
+      "evidence": [],
+      "risks": [
+        "missing/incomplete: news"
+      ],
+      "next_step": "Re-run when the next data refresh lands, or when the conflicting evidence resolves.",
+      "meta": {
+        "decision": "WAIT",
+        "approved": [],
+        "held": [],
+        "integrity": [
+          {
+            "name": "pipeline_present",
+            "pass": true,
+            "detail": "2 report(s) present through news"
+          },
+          {
+            "name": "stages_complete",
+            "pass": true,
+            "detail": "incomplete stage(s): n, e, w, s,  , (, n, e, e, d, s, _, d, a, t, a, )"
+          },
+          {
+            "name": "paper_only",
+            "pass": true,
+            "detail": "mode=paper, live orders=False"
+          },
+          {
+            "name": "timestamps",
+            "pass": false,
+            "detail": "every report carries an ISO timestamp"
+          },
+          {
+            "name": "risk_gate_exists",
+            "pass": false,
+            "detail": "no risk report"
+          },
+          {
+            "name": "risk_not_blanket_veto",
+            "pass": false,
+            "detail": "risk cleared nothing"
+          }
+        ],
+        "disagreements": [],
+        "counts": {
+          "plans": 0,
+          "waits": 0,
+          "risk_passed": 0,
+          "risk_rejected": 0,
+          "missing_reports": [],
+          "incomplete_reports": [
+            "news"
+          ]
+        },
+        "data_source": "live public market data",
+        "final_word": "Paper only. No order endpoint exists in this project. Manual human approval is required before any action."
+      }
+    }
+  },
+  "halted_at": "news",
+  "boss": {
+    "agent": "boss",
+    "label": "BOSS",
+    "timestamp_utc": "2026-12-19T15:54:03Z",
+    "status": "complete",
+    "summary": "Halted at NEWS because the stage returned needs_data. No trade is approved.",
+    "evidence": [],
+    "risks": [
+      "missing/incomplete: news"
+    ],
+    "next_step": "Re-run when the next data refresh lands, or when the conflicting evidence resolves.",
+    "meta": {
+      "decision": "WAIT",
+      "approved": [],
+      "held": [],
+      "integrity": [
+        {
+          "name": "pipeline_present",
+          "pass": true,
+          "detail": "2 report(s) present through news"
+        },
+        {
+          "name": "stages_complete",
+          "pass": true,
+          "detail": "incomplete stage(s): n, e, w, s,  , (, n, e, e, d, s, _, d, a, t, a, )"
+        },
+        {
+          "name": "paper_only",
+          "pass": true,
+          "detail": "mode=paper, live orders=False"
+        },
+        {
+          "name": "timestamps",
+          "pass": false,
+          "detail": "every report carries an ISO timestamp"
+        },
+        {
+          "name": "risk_gate_exists",
+          "pass": false,
+          "detail": "no risk report"
+        },
+        {
+          "name": "risk_not_blanket_veto",
+          "pass": false,
+          "detail": "risk cleared nothing"
+        }
+      ],
+      "disagreements": [],
+      "counts": {
+        "plans": 0,
+        "waits": 0,
+        "risk_passed": 0,
+        "risk_rejected": 0,
+        "missing_reports": [],
+        "incomplete_reports": [
+          "news"
+        ]
+      },
+      "data_source": "live public market data",
+      "final_word": "Paper only. No order endpoint exists in this project. Manual human approval is required before any action."
+    }
+  },
+  "paper": {
+    "mode": "paper",
+    "currency": "USD",
+    "starting_cash": 100.0,
+    "cash": 64.48,
+    "equity": 64.48,
+    "realized_pnl": -35.52,
+    "unrealized_pnl": 0,
+    "total_pnl": -35.52,
+    "return_pct": -35.52,
+    "open_count": 0,
+    "working_count": 0,
+    "closed_count": 6,
+    "win_count": 0,
+    "loss_count": 6,
+    "win_rate": 0.0,
+    "gross_win": 0,
+    "gross_loss": -35.52,
+    "best_trade": 0.0,
+    "worst_trade": -15.18,
+    "max_drawdown_pct": -35.52,
+    "open_positions": [],
+    "working_orders": [],
+    "closed_trades": [
+      {
+        "trade_id": "P1794514684516-006",
+        "market_id": "3128886",
+        "question": "US announces end of Iranian blockade by December 31, 2026?",
+        "side": "No",
+        "entry": 0.72,
+        "exit": 0.2735,
+        "exit_reason": "stop",
+        "shares": 34,
+        "cost_basis": 24.48,
+        "pnl": -15.18,
+        "return_pct": -62.01,
+        "closed_utc": "2026-11-13T01:23:02Z",
+        "held_hours": 5.08
+      },
+      {
+        "trade_id": "P1794170517951-005",
+        "market_id": "561974",
+        "question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
+        "side": "No",
+        "entry": 0.658,
+        "exit": 0.3215,
+        "exit_reason": "stop",
+        "shares": 37,
+        "cost_basis": 24.35,
+        "pnl": -12.45,
+        "return_pct": -51.13,
+        "closed_utc": "2026-11-09T00:05:47Z",
+        "held_hours": 3.4
+      },
+      {
+        "trade_id": "P1794080336637-004",
+        "market_id": "561979",
+        "question": "Will Ron DeSantis win the 2028 Republican presidential nomination?",
+        "side": "Yes",
+        "entry": 0.141,
+        "exit": 0.1235,
+        "exit_reason": "stop",
+        "shares": 113,
+        "cost_basis": 15.93,
+        "pnl": -1.97,
+        "return_pct": -12.37,
+        "closed_utc": "2026-11-07T23:04:10Z",
+        "held_hours": 3.42
+      },
+      {
+        "trade_id": "P1793443620743-003",
+        "market_id": "679022",
+        "question": "Will David Lisnard win the 2027 French presidential election?",
+        "side": "Yes",
+        "entry": 0.197,
+        "exit": 0.1615,
+        "exit_reason": "stop",
+        "shares": 100,
+        "cost_basis": 19.7,
+        "pnl": -3.55,
+        "return_pct": -18.02,
+        "closed_utc": "2026-10-31T15:59:15Z",
+        "held_hours": 5.2
+      },
+      {
+        "trade_id": "P1792456902121-002",
+        "market_id": "682708",
+        "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+        "side": "Yes",
+        "entry": 0.499,
+        "exit": 0.499,
+        "exit_reason": "time_limit",
+        "shares": 50,
+        "cost_basis": 24.95,
+        "pnl": 0.0,
+        "return_pct": 0.0,
+        "closed_utc": "2026-10-20T05:22:51Z",
+        "held_hours": 4.69
+      },
+      {
+        "trade_id": "P1792385133524-001",
+        "market_id": "682708",
+        "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+        "side": "No",
+        "entry": 0.522,
+        "exit": 0.4715,
+        "exit_reason": "stop",
+        "shares": 47,
+        "cost_basis": 24.53,
+        "pnl": -2.37,
+        "return_pct": -9.66,
+        "closed_utc": "2026-10-19T04:46:32Z",
+        "held_hours": 0.02
+      }
+    ],
+    "equity_curve": [
+      {
+        "t": "2026-11-08T02:30:34Z",
+        "equity": 92.11
+      },
+      {
+        "t": "2026-11-08T09:31:21Z",
+        "equity": 92.11
+      },
+      {
+        "t": "2026-11-08T16:21:57Z",
+        "equity": 92.11
+      },
+      {
+        "t": "2026-11-08T20:41:57Z",
+        "equity": 79.66
+      },
+      {
+        "t": "2026-11-09T00:05:47Z",
+        "equity": 79.66
+      },
+      {
+        "t": "2026-11-09T06:35:41Z",
+        "equity": 79.66
+      },
+      {
+        "t": "2026-11-09T16:53:05Z",
+        "equity": 79.66
+      },
+      {
+        "t": "2026-11-10T00:36:09Z",
+        "equity": 79.66
+      },
+      {
+        "t": "2026-11-10T07:46:12Z",
+        "equity": 79.66
+      },
+      {
+        "t": "2026-11-10T16:15:51Z",
+        "equity": 79.66
+      },
+      {
+        "t": "2026-11-10T21:53:52Z",
+        "equity": 79.66
+      },
+      {
+        "t": "2026-11-11T01:45:42Z",
+        "equity": 79.66
+      },
+      {
+        "t": "2026-11-11T08:27:45Z",
+        "equity": 79.66
+      },
+      {
+        "t": "2026-11-11T16:31:53Z",
+        "equity": 79.66
+      },
+      {
+        "t": "2026-11-11T23:05:53Z",
+        "equity": 79.66
+      },
+      {
+        "t": "2026-11-12T03:49:38Z",
+        "equity": 79.66
+      },
+      {
+        "t": "2026-11-12T12:22:11Z",
+        "equity": 79.66
+      },
+      {
+        "t": "2026-11-12T20:18:04Z",
+        "equity": 79.66
+      },
+      {
+        "t": "2026-11-13T01:23:02Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-13T08:36:33Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-13T16:45:31Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-13T22:15:20Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-14T02:30:18Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-14T09:21:12Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-14T15:58:00Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-14T20:36:24Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-15T00:21:35Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-15T07:00:13Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-15T14:41:19Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-15T19:58:40Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-15T23:55:16Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-16T05:36:54Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-16T14:01:36Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-16T23:24:53Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-17T05:11:53Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-17T14:30:35Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-17T22:40:33Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-18T03:53:37Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-18T12:47:38Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-18T21:12:01Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-19T02:37:13Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-19T10:47:06Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-19T19:24:41Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-20T01:24:57Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-20T08:58:17Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-20T17:42:31Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-20T23:23:35Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-21T04:12:26Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-21T12:44:46Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-21T19:50:50Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-22T00:10:44Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-22T06:53:01Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-22T15:08:14Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-22T21:05:02Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-23T01:45:33Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-23T10:29:25Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-23T22:12:20Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-24T06:06:51Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-24T17:48:57Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-25T02:02:28Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-25T11:20:14Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-25T20:35:52Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-26T03:10:17Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-26T12:39:00Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-26T21:57:25Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-27T04:03:57Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-27T13:54:13Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-27T22:33:37Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-28T04:17:17Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-28T13:28:02Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-28T21:14:40Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-29T02:16:12Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-29T10:51:32Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-29T19:03:42Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-30T01:22:50Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-30T10:24:26Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-11-30T23:35:25Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-01T12:16:58Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-02T11:07:51Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-03T13:28:44Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-04T08:21:43Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-04T17:17:14Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-05T00:02:30Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-05T07:50:27Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-05T16:54:32Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-05T22:57:53Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-06T03:50:09Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-06T13:00:34Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-06T21:18:27Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-07T02:47:09Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-07T12:53:26Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-08T02:50:40Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-08T14:02:28Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-09T00:43:47Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-09T12:03:00Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-10T03:06:22Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-10T18:17:03Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-11T09:22:15Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-12T02:44:45Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-12T17:25:26Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-13T07:00:48Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-13T22:52:36Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-14T10:33:47Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-15T07:59:07Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-16T03:39:04Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-16T14:54:32Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-16T22:31:54Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-17T02:51:20Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-17T09:25:54Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-17T15:59:16Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-17T20:28:51Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-17T23:49:19Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-18T04:38:08Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-18T10:49:45Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-18T16:39:15Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-18T20:49:57Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-19T00:11:25Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-19T05:18:56Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-19T10:56:43Z",
+        "equity": 64.48
+      },
+      {
+        "t": "2026-12-19T15:54:03Z",
+        "equity": 64.48
+      }
+    ],
+    "updated_utc": "2026-12-19T15:54:03Z",
+    "policy": "simulated fills at quoted prices; no broker, wallet or order client",
+    "filled_this_run": [],
+    "queued_this_run": [],
+    "opened_this_run": []
+  },
+  "validation": {
+    "ok": true,
+    "errors": []
+  }
+}
