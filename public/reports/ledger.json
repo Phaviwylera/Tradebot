@@ -116,10 +116,6 @@
     ],
     "equity_curve": [
       {
-        "t": "2026-11-08T20:41:57Z",
-        "equity": 79.66
-      },
-      {
         "t": "2026-11-09T00:05:47Z",
         "equity": 79.66
       },
@@ -594,9 +590,13 @@
       {
         "t": "2026-12-20T01:27:57Z",
         "equity": 64.48
+      },
+      {
+        "t": "2026-12-20T06:59:51Z",
+        "equity": 64.48
       }
     ],
-    "updated_utc": "2026-12-20T01:27:57Z",
+    "updated_utc": "2026-12-20T06:59:51Z",
     "policy": "simulated fills at quoted prices; no broker, wallet or order client"
   },
   "starting_cash": 100.0,
@@ -1687,7 +1687,11 @@
     {
       "t": "2026-12-20T01:27:57Z",
       "equity": 64.48
+    },
+    {
+      "t": "2026-12-20T06:59:51Z",
+      "equity": 64.48
     }
   ],
-  "updated_utc": "2026-12-20T01:27:57Z"
+  "updated_utc": "2026-12-20T06:59:51Z"
 }
