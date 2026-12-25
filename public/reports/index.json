@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-25T16:38:59Z",
+  "updated_at": "2026-12-25T21:38:38Z",
   "runs": [
+    {
+      "run_id": "20261225T213823Z-live",
+      "finished_utc": "2026-12-25T21:38:38Z",
+      "source": "live",
+      "synthetic": false,
+      "decision": "WAIT",
+      "approved": 0,
+      "equity": 64.48,
+      "paper_pnl": -35.52,
+      "open_positions": 0,
+      "plans": 0,
+      "risk_passed": 0,
+      "risk_rejected": 0,
+      "waits": 0,
+      "halted_at": "charts",
+      "universe_size": 800,
+      "duration_ms": 14981,
+      "risk_reviewed": 0
+    },
     {
       "run_id": "20261225T163844Z-live",
       "finished_utc": "2026-12-25T16:38:59Z",
@@ -75,25 +94,6 @@
       "halted_at": "charts",
       "universe_size": 799,
       "duration_ms": 12907,
-      "risk_reviewed": 0
-    },
-    {
-      "run_id": "20261224T164620Z-live",
-      "finished_utc": "2026-12-24T16:46:39Z",
-      "source": "live",
-      "synthetic": false,
-      "decision": "WAIT",
-      "approved": 0,
-      "equity": 64.48,
-      "paper_pnl": -35.52,
-      "open_positions": 0,
-      "plans": 0,
-      "risk_passed": 0,
-      "risk_rejected": 0,
-      "waits": 0,
-      "halted_at": "charts",
-      "universe_size": 800,
-      "duration_ms": 18288,
       "risk_reviewed": 0
     }
   ]
